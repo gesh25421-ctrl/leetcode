@@ -17,16 +17,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/gesh25421-ctrl/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/gesh25421-ctrl/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/gesh25421-ctrl/leetcode/tree/master/0242-valid-anagram) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gesh25421-ctrl/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/gesh25421-ctrl/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/gesh25421-ctrl/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/gesh25421-ctrl/leetcode/tree/master/0242-valid-anagram) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gesh25421-ctrl/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/gesh25421-ctrl/leetcode/tree/master/0242-valid-anagram) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gesh25421-ctrl/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -35,8 +38,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/gesh25421-ctrl/leetcode/tree/master/0169-majority-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gesh25421-ctrl/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/gesh25421-ctrl/leetcode/tree/master/0169-majority-element) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gesh25421-ctrl/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
