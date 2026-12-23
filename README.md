@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gesh25421-ctrl/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/gesh25421-ctrl/leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/gesh25421-ctrl/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/gesh25421-ctrl/leetcode/tree/master/0217-contains-duplicate) |
 ## Dynamic Programming
@@ -47,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gesh25421-ctrl/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/gesh25421-ctrl/leetcode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
