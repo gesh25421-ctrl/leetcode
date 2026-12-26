@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/gesh25421-ctrl/leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/gesh25421-ctrl/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/gesh25421-ctrl/leetcode/tree/master/0217-contains-duplicate) |
+| [3842-toggle-light-bulbs](https://github.com/gesh25421-ctrl/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/gesh25421-ctrl/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/gesh25421-ctrl/leetcode/tree/master/0242-valid-anagram) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gesh25421-ctrl/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/gesh25421-ctrl/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -26,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/gesh25421-ctrl/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/gesh25421-ctrl/leetcode/tree/master/0242-valid-anagram) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gesh25421-ctrl/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/gesh25421-ctrl/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -52,4 +55,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/gesh25421-ctrl/leetcode/tree/master/0136-single-number) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/gesh25421-ctrl/leetcode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
