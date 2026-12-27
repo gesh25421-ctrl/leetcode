@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/gesh25421-ctrl/leetcode/tree/master/0242-valid-anagram) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gesh25421-ctrl/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/gesh25421-ctrl/leetcode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -59,4 +60,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/gesh25421-ctrl/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/gesh25421-ctrl/leetcode/tree/master/3894-traffic-signal-color) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/gesh25421-ctrl/leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
