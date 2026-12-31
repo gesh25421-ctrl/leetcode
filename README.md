@@ -69,4 +69,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/gesh25421-ctrl/leetcode/tree/master/1791-find-center-of-star-graph) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/gesh25421-ctrl/leetcode/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/gesh25421-ctrl/leetcode/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/gesh25421-ctrl/leetcode/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/gesh25421-ctrl/leetcode/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
